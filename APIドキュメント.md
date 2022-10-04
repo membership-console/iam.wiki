@@ -44,6 +44,13 @@ DELETE
 /api/users/{user_id}
 ```
 
+#### ログインユーザ取得API
+
+```
+GET
+/api/users/me
+```
+
 ## User Group API
 
 #### ユーザグループリスト取得API
