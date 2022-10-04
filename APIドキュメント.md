@@ -16,9 +16,32 @@ GET
 
 ## User API
 
+#### ユーザリスト取得API
+
 ```
 GET
 /api/users
+```
+
+#### ユーザ取得API
+
+```
+GET
+/api/users/{user_id}
+```
+
+#### ユーザ更新API
+
+```
+PUT
+/api/users/{user_id}
+```
+
+#### ユーザ削除API
+
+```
+DELETE
+/api/users/{user_id}
 ```
 
 ## User Group API
