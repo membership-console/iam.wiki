@@ -1,4 +1,4 @@
-## User API
+## Auth API
 
 #### ログインAPI
 
@@ -12,6 +12,13 @@ POST
 ```
 GET
 /api/logout
+```
+
+## User API
+
+```
+GET
+/api/users
 ```
 
 ## User Group API
